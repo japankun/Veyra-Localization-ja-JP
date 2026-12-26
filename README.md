@@ -102,3 +102,15 @@ Veyra/
 
 元になった多言語字幕プロジェクトがあるみたい。後で知りました。
 - https://github.com/liusihang/GTAVI-LocalizationPlus-Translations/releases
+
+# License
+
+|Repository|License|
+|---|---|
+|https://github.com/Likely7/Veyra-NRVideo|GPL-3.0 license|
+|https://github.com/liusihang/GTAVI-LocalizationPlus-Translations|GPL-3.0 license, Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)|
+
+Community translations may vary in accuracy and fluency. Automated checks verify file structure and compatibility, not linguistic quality.
+
+Project-owned code and tools are released under GPL-3.0. Community members' original translation contributions are shared under CC BY-SA 4.0 to the extent they hold the rights. Third-party game dialogue, lyrics, and other source materials are not covered by these grants.
+https://github.com/liusihang/GTAVI-LocalizationPlus-Translations
