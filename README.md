@@ -1,4 +1,4 @@
-# Veyra-LocalizationPlus-ja-JP
+# Veyra-Localization-ja-JP
 
 以下の RadioSub 版から 字幕データを Gemini-3.8-flash、DeepSeek-V4-Pro-Qwen3.5-9B で日本語化したやつ。
 Gemini のみだと処理できない単語があるのでハイブリットです。
